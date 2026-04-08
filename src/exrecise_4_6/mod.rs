@@ -1,0 +1,9 @@
+pub mod exercise1_a;
+pub mod exercise1_b;
+pub mod exercise1_c;
+pub mod exercise1_d;
+pub mod exercise1;
+pub mod exercise2;
+pub mod exercise3;
+pub mod exercise4;
+pub mod exercise5;

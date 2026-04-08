@@ -1,0 +1,13 @@
+pub mod trocar_valor_dois_numeros;
+pub mod mega_sena;
+pub mod exercise4;
+pub mod exercise5;
+pub mod exercise6;
+pub mod exercise7;
+pub mod exercise9;
+pub mod exercise10;
+pub mod exercise11;
+pub mod exercise11_1;
+pub mod par_ou_impar;
+pub mod exercise12;
+pub mod exercise13;
